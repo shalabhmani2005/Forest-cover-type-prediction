@@ -1,0 +1,1 @@
+This is project which predicts the type of forest based on input features passed.
